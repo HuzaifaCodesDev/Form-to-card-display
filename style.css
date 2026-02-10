@@ -1,0 +1,49 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+body {
+    background: linear-gradient(rgb(45, 204, 204), rgb(81, 79, 192), rgb(77, 118, 231));
+    height: 100ch;
+}
+input{
+  display: inline-block;
+}
+
+#main{
+  padding: 12px 22px;
+  border-radius: 20px;
+  display: block;
+}
+
+.card{
+  max-width: 300px;
+  color: rgb(115, 158, 196);
+  margin-top: 40;
+  border-radius: 10px;
+  display:inline-block;
+  padding: 20px;
+  border: 1px solid seashell;
+}
+.profile{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.card p{
+  font-size: 12px;
+  margin-top: 20px;
+
+}
+.profile image{
+  object-fit: cover;
+  border-radius: 20px;
+  height: 50px;
+  width: 50px;
+}
